@@ -1,0 +1,142 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.form-container{
+ 
+  background-color: azure;
+}
+.form-field {
+display: flex;
+flex-direction: column;
+align-items: center;
+margin-left: 40px;
+  margin-top: 20px;
+  
+}
+.form-field input{
+  display: block;
+  align-items: center;
+  height: 30px;
+  width:500px
+}
+.form-field label {
+  display: flex;
+  width: 100%;
+  margin-left: 730px;
+  align-items: center;
+  
+  
+  margin-bottom: 10px; /* Space between label and input */
+  font-weight: bold; /* Make labels bold */
+}
+
+.form-field select{
+  width:500px;
+  height: 40px;
+}
+button{
+  margin-top: 50px;
+  background-color: aquamarine;
+}
+
+.auth-btns{
+  display: flex;
+  gap: 70px;
+  justify-content: flex-end;
+
+ width:1300px;
+ 
+  
+}
+
+.auth{
+  width: 100%;
+}
+
+.record-btns
+{
+  display: flex;
+  gap: 80px;
+ justify-content: center; 
+}
+
+
+
+/* General table styling */
+.styled-table {
+  width: 100%;
+  border-collapse: collapse; /* Merge adjacent borders */
+  margin-top: 20px;
+  border: 2px solid black; /* Outer border for the table */
+}
+
+/* Header styling */
+.styled-table th {
+  border: 1px solid black; /* Border around header cells */
+  text-align: left;
+  padding: 8px;
+  background-color: #15c5f1; /* Light gray header background */
+}
+
+/* Body cells styling */
+.styled-table td {
+  border: 1px solid black; /* Border around table cells */
+  padding: 10px;
+}
+
+/* Alternating row colors */
+.styled-table tr:nth-child(even) {
+  background-color: #f9f9f9; /* Light gray for alternate rows */
+}
+
+.getuser-btns{
+  display: flex;
+  gap:150px;
+  justify-content: center;
+}
+#total{
+  margin-top: 30px;
+  font-size: 27px;
+
+ justify-content: left;
+}
